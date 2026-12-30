@@ -18,6 +18,12 @@ Or install it yourself as:
 
     $ gem install altertable-lakehouse
 
+## Compute sizes
+
+`3XL` is the largest supported compute size (128 threads). `4XL` is deprecated;
+the server still accepts it and runs it as `3XL`. Existing requests keep their
+wire value for compatibility. Prefer `3XL` for new requests.
+
 ## Quick Start
 
 ```ruby
